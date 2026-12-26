@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>New Africa · Restaurant, salsa et kizomba · Sacré-Cœur 3, Dakar</title>
+<meta name="description" content="New Africa, restaurant de Sacré-Cœur 3 à Dakar : cuisine entre Caraïbes, France, Maroc et Sénégal, soirées salsa le samedi, cours de kizomba et karaoké. Ouvert le soir, du lundi au samedi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0f1422;--night2:#171e31;--cobalt:#1f4fb4;--ochre:#e07a1f;--yellow:#f2c230;--green:#2f8f5b;--paper:#f6efe2;
+  --t1:#f6efe2;--t2:rgba(246,239,226,.74);--t3:rgba(246,239,226,.5);--line:rgba(246,239,226,.14);
+  --ink:#141a2a;--ink2:#4a5164;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --disp:"Bricolage Grotesque",system-ui,sans-serif;--sans:"Instrument Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--t1);font:400 17px/1.6 var(--sans);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.demo{background:#000;color:#cdd2dc;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:50;background:rgba(15,20,34,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{height:64px;display:flex;align-items:center;gap:24px}
+.logo{text-decoration:none;font:800 21px/1 var(--disp);font-stretch:80%;letter-spacing:.01em;display:flex;align-items:center;gap:10px}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--yellow);box-shadow:14px 0 0 var(--ochre),28px 0 0 var(--cobalt);margin-right:30px}
+nav.m{margin-left:auto;display:flex;gap:24px}
+nav.m a{text-decoration:none;font-size:15px;color:var(--t2);transition:color .15s var(--ease)}
+nav.m a:hover{color:var(--t1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:background-color .15s var(--ease),border-color .15s var(--ease),transform .1s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.y{background:var(--yellow);color:var(--night)}.btn.y:hover{background:#ffd34d}
+.btn.g{border-color:rgba(246,239,226,.4)}.btn.g:hover{background:rgba(246,239,226,.08)}
+.btn.sm{height:38px;padding:0 16px;font-size:14px}
+section{scroll-margin-top:72px}
+.kick{font-size:13px;font-weight:600;color:var(--yellow);margin-bottom:12px}
+h2{font:700 clamp(40px,5.6vw,76px)/.96 var(--disp);font-stretch:82%;letter-spacing:-.01em;margin-bottom:18px}
+.sub{color:var(--t2);max-width:34em}
+
+
+/* 0 · la mosaïque s'assemble */
+.mosa{position:relative;height:380vh;background:#07090f}
+.mstick{position:sticky;top:64px;height:calc(100vh - 64px);overflow:hidden;perspective:1400px}
+.tiles{position:absolute;inset:0;transform-style:preserve-3d}
+.tile{position:absolute;background-repeat:no-repeat;will-change:transform,opacity;backface-visibility:hidden}
+.mstick::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(7,9,15,.78),rgba(7,9,15,.2) 60%),linear-gradient(180deg,rgba(7,9,15,0) 50%,rgba(7,9,15,.6));opacity:var(--shade,0)}
+.mtitle{position:absolute;inset:0;z-index:2;display:flex;align-items:center;opacity:0;pointer-events:none}
+.mk{font-size:13px;font-weight:600;color:var(--yellow)}
+.mtitle h1{font:800 clamp(80px,15vw,230px)/.82 var(--disp);font-stretch:75%;letter-spacing:-.02em;margin:14px 0 18px}
+.mtitle h1 em{font-style:normal;color:var(--yellow)}
+.ml{max-width:30em;color:var(--t2);font-size:18px;margin-bottom:26px}
+.mintro{position:absolute;inset:0;z-index:4;display:flex;align-items:center;justify-content:center;text-align:center;font:800 clamp(64px,11vw,170px)/.86 var(--disp);font-stretch:75%;letter-spacing:-.02em;pointer-events:none;text-shadow:0 2px 30px rgba(0,0,0,.6)}.mintro em{font-style:normal;color:var(--yellow)}
+.mhint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:2;font-size:13px;color:var(--t2)}
+.finale .big{font:800 clamp(60px,10vw,150px)/.86 var(--disp);font-stretch:75%;letter-spacing:-.02em}
+.finale .big em{font-style:normal;color:var(--yellow)}
+/* 1 · le compte : un, deux, trois… */
+.count{position:relative;height:600vh;background:#000}
+.cstick{position:sticky;top:64px;height:calc(100vh - 64px);overflow:hidden}
+.shot{position:absolute;inset:0;opacity:0}
+.shot img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 35%,rgba(0,0,0,.75))}
+.num{position:absolute;right:max(24px,calc((100vw - 1200px)/2 + 24px));top:50%;transform:translateY(-50%);font:800 clamp(160px,30vw,420px)/.8 var(--disp);font-stretch:75%;color:var(--yellow);mix-blend-mode:screen;pointer-events:none;font-variant-numeric:tabular-nums}
+.say{position:absolute;left:max(32px,calc((100vw - 1200px)/2 + 32px));bottom:15%;max-width:560px}
+.say b{display:block;font:700 clamp(38px,5vw,72px)/.95 var(--disp);font-stretch:80%;margin-bottom:8px}
+.say span{font-size:17px;color:var(--t2)}
+.dots{position:absolute;left:max(32px,calc((100vw - 1200px)/2 + 32px));top:28px;display:flex;gap:12px;align-items:center}
+.dots i{width:12px;height:12px;border-radius:50%;border:2px solid rgba(246,239,226,.6);transition:background-color .15s var(--ease),transform .15s var(--ease),border-color .15s var(--ease)}
+.dots i.rest{border-style:dashed}
+.dots i.on{background:var(--yellow);border-color:var(--yellow);transform:scale(1.25)}
+.dots small{margin-left:8px;font-size:13px;color:var(--t2)}
+.finale{position:absolute;inset:0;isolation:isolate;z-index:3;display:flex;align-items:flex-end;padding-bottom:10vh;opacity:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.65))}
+.finale img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.finale::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.7),rgba(0,0,0,.15) 65%),linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.7))}
+.finale h1{font:800 clamp(72px,14vw,220px)/.82 var(--disp);font-stretch:75%;letter-spacing:-.02em}
+.finale h1 em{font-style:normal;color:var(--yellow)}
+.finale .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 24px;color:var(--t2);font-size:16px}
+.finale .meta b{color:var(--t1)}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:13px;color:var(--t2)}
+
+/* 2 · les soirées */
+.nights{padding:120px 0;background:var(--night)}
+.ngrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.ngrid>*{min-width:0}
+.ev{border-top:1px solid var(--line);margin-top:28px}
+.ev>div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ev b{font:700 26px/1 var(--disp);font-stretch:80%;color:var(--yellow)}
+.ev h3{font:600 19px/1.3 var(--sans);margin-bottom:4px}
+.ev p{color:var(--t2);font-size:15px}
+.tilt{position:relative;aspect-ratio:3/4;max-width:460px;justify-self:end;width:100%}
+.tilt figure{position:absolute;width:72%;aspect-ratio:3/4;overflow:hidden;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.5);transition:transform .6s var(--ease)}
+.tilt figure img{width:100%;height:100%;object-fit:cover}
+.tilt .f1{left:0;top:6%;transform:rotate(-6deg)}
+.tilt .f2{right:0;top:0;transform:rotate(5deg)}
+.tilt:hover .f1{transform:rotate(-10deg) translateX(-12px)}.tilt:hover .f2{transform:rotate(9deg) translateX(12px)}
+
+/* 3 · à table */
+.table{background:var(--paper);color:var(--ink);padding:120px 0}
+.table .kick{color:var(--ochre)}
+.table .sub{color:var(--ink2)}
+.flags{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 36px}
+.flags span{height:40px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px solid rgba(20,26,42,.2);font-weight:500;font-size:15px}
+.dishes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+.dish{position:relative;overflow:hidden;border-radius:6px;min-height:360px;color:#fff}
+.dish img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.dish:hover img{transform:scale(1.05)}
+.dish::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.75))}
+.dish div{position:absolute;left:20px;right:20px;bottom:18px;z-index:2}
+.dish h3{font:700 26px/1 var(--disp);font-stretch:85%;margin-bottom:4px}
+.dish p{font-size:14px;color:rgba(255,255,255,.82)}
+.cited{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cited div{border-top:2px solid var(--ink);padding-top:12px}
+.cited b{display:block;font:700 22px/1.05 var(--disp);font-stretch:85%;margin-bottom:4px}
+.cited span{font-size:14px;color:var(--ink2)}
+.note{margin-top:22px;font-size:14px;color:var(--ink2)}
+
+/* 4 · ce soir */
+.tonight{padding:120px 0 104px;background:var(--cobalt);position:relative;overflow:hidden}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.tgrid>*{min-width:0}
+.status{font:800 clamp(52px,7vw,104px)/.9 var(--disp);font-stretch:78%;margin:8px 0 14px}
+.status em{font-style:normal;color:var(--yellow)}
+.cd{font-size:18px;color:var(--t2);margin-bottom:28px}
+.cd b{color:var(--t1);font-variant-numeric:tabular-nums}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(246,239,226,.22);font-variant-numeric:tabular-nums}
+.hours .off{color:var(--t3)}.hours .today{color:var(--yellow);font-weight:600}
+footer{background:#000;color:var(--t3);font-size:14px;padding:28px 0 100px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.mbar{display:none}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.seen{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .wrap{padding:0 20px}
+  nav.m{display:none}.bar .btn{margin-left:auto}
+  .count{height:540vh}
+  .mosa{height:340vh}
+  .mtitle h1{font-size:30vw}.ml{font-size:16px}
+  .num{right:12px;top:38%;font-size:58vw}
+  .say{left:20px;right:20px;bottom:14%}
+  .dots{left:20px;top:20px;gap:9px}.dots i{width:10px;height:10px}
+  .finale{padding-bottom:14vh}
+  .ngrid,.tgrid{grid-template-columns:1fr;gap:32px}
+  .tilt{justify-self:center;max-width:340px}
+  .nights,.table,.tonight{padding:80px 0}
+  .dishes{grid-template-columns:1fr}.dish{min-height:300px}
+  .cited{grid-template-columns:1fr 1fr}
+  .ev>div{grid-template-columns:96px 1fr}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(15,20,34,.96);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s var(--ease)}
+  .mbar.on{transform:none}.mbar .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}html{scroll-behavior:auto}
+  .count,.mosa{height:auto}.mstick{position:relative;min-height:100vh}.mintro{display:none}.mtitle{opacity:1;position:relative;min-height:100vh;pointer-events:auto}.cstick{position:relative;height:auto;min-height:100vh}
+  .shot,.num,.say,.dots{display:none}.finale{opacity:1;position:relative;min-height:100vh;pointer-events:auto}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="demo">Démo réalisée par Nandi Stephen pour New Africa. Ce n'est pas le site officiel.</div>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><i></i>NEW AFRICA</a>
+    <nav class="m" aria-label="Navigation"><a href="#compte">Le samedi</a><a href="#soirees">Les soirées</a><a href="#table">À table</a><a href="#ce-soir">Ce soir</a></nav>
+    <a class="btn y sm" href="tel:+221338275371">Réserver</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="mosa" id="mosaique" aria-label="New Africa, pièce par pièce">
+  <div class="mstick" id="mstick">
+    <div class="tiles" id="tiles" aria-hidden="true"></div>
+    <div class="mtitle" id="mtitle"><div class="wrap">
+      <span class="mk">Sacré-Cœur 3 · Dakar · depuis le soir jusqu'à tard</span>
+      <h1 id="h1">NEW<br><em>AFRICA</em></h1>
+      <p class="ml">Un restaurant assemblé pièce par pièce : des murs peints, un bar en mosaïque, un jardin, une piste. Et le samedi, la salsa.</p>
+      <div class="acts"><a class="btn y" href="tel:+221338275371">Réserver : 33 827 53 71</a><a class="btn g" href="#compte">Entrer</a></div>
+    </div></div>
+    <p class="mintro" id="mintro" aria-hidden="true"><span>Pièce<br>par <em>pièce.</em></span></p>
+    <p class="mhint" id="mhint">Faites défiler : la mosaïque s'assemble</p>
+  </div>
+</section>
+<section class="count" id="compte" aria-label="Un, deux, trois">
+  <div class="cstick">
+    <div class="shot" data-b="1"><img src="img/salle.webp" width="2200" height="1238" alt="La salle colorée du New Africa, murs peints et portes bleues"></div>
+    <div class="shot" data-b="2"><img src="img/bar.webp" width="1500" height="2000" alt="Le bar, sa plaque Rue de la soif et son vieux frigo orange"></div>
+    <div class="shot" data-b="3"><img src="img/jardin.webp" width="1500" height="2000" alt="Le jardin du New Africa le soir, tables sous les plantes"></div>
+    <div class="shot" data-b="5"><img src="img/cocktails.webp" width="1500" height="2000" alt="Deux cocktails colorés sur une table en mosaïque"></div>
+    <div class="shot" data-b="6"><img src="img/tajine.webp" width="1800" height="1192" alt="Un tajine de boulettes en sauce"></div>
+    <div class="shot" data-b="7"><img src="img/escargots.webp" width="1500" height="2000" alt="Des escargots au beurre persillé et un verre de vin"></div>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="rest"></i><i></i><i></i><i></i><i class="rest"></i><small id="beatlbl">le compte de la salsa</small></div>
+    <div class="num" id="num" aria-hidden="true">1</div>
+    <div class="say" id="say"><b id="sayB">Un.</b><span id="sayS">On pousse la porte bleue.</span></div>
+    <div class="finale" id="finale"><img src="img/salle.webp" width="2200" height="1238" alt=""><div class="wrap">
+      <p class="big">Et le samedi,<br><em>on danse.</em></p>
+      <div class="meta"><span>Soirée salsa le samedi soir</span><span>Cours de kizomba en semaine</span><span id="openline">Le soir, dès 18h30</span></div>
+      <div class="acts"><a class="btn y" href="tel:+221338275371">Réserver : 33 827 53 71</a><a class="btn g" href="#soirees">Les soirées</a></div>
+    </div></div>
+    <div class="hint" id="hint">Le compte de la salsa : un, deux, trois…</div>
+  </div>
+</section>
+
+<section class="nights" id="soirees">
+  <div class="wrap ngrid">
+    <div>
+      <div class="kick rv">Les soirées</div>
+      <h2 class="rv">Ici, on dîne.<br>Et puis on danse.</h2>
+      <p class="sub rv">New Africa, c'est un restaurant, un jardin, un bar et une piste. Les habitués le disent dans leurs avis : les samedis soirs sont les meilleurs.</p>
+      <div class="ev rv">
+        <div><b>Samedi</b><div><h3>Soirée salsa</h3><p>Le samedi soir, la salsa prend la salle, avec El Tiempo de Salsa.</p></div></div>
+        <div><b>En semaine</b><div><h3>Cours de kizomba et de salsa</h3><p>Des cours le soir pour apprendre les pas, avant de les tester sur la piste.</p></div></div>
+        <div><b>Karaoké</b><div><h3>Les soirées micro</h3><p>Le karaoké revient dans des dizaines d'avis. Demandez les prochaines dates.</p></div></div>
+      </div>
+    </div>
+    <div class="tilt rv" aria-hidden="true">
+      <figure class="f1"><img src="img/jardin.webp" alt="" loading="lazy"></figure>
+      <figure class="f2"><img src="img/bar.webp" alt="" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="table" id="table">
+  <div class="wrap">
+    <div class="kick rv">À table</div>
+    <h2 class="rv">Toutes les Afriques.<br>Et la Caraïbe en plus.</h2>
+    <p class="sub rv">Une cuisine qui voyage, entre les épices du Maroc, les classiques français, les saveurs des Caraïbes et le goût d'ici.</p>
+    <div class="flags rv"><span>Sénégal</span><span>Maroc</span><span>Caraïbes</span><span>France</span></div>
+    <div class="dishes">
+      <article class="dish rv"><img src="img/tajine.webp" width="1800" height="1192" alt="Tajine de boulettes en sauce" loading="lazy"><div><h3>Le tajine</h3><p>Mijoté dans son plat en terre.</p></div></article>
+      <article class="dish rv"><img src="img/escargots.webp" width="1500" height="2000" alt="Escargots au beurre persillé" loading="lazy"><div><h3>Les escargots</h3><p>Au beurre persillé, le clin d'œil français.</p></div></article>
+      <article class="dish rv"><img src="img/cocktails.webp" width="1500" height="2000" alt="Deux cocktails colorés" loading="lazy"><div><h3>Les cocktails</h3><p>Pour commencer la soirée, ou la continuer.</p></div></article>
+    </div>
+    <div class="cited rv">
+      <div><b>Tajine de lotte</b><span>cité par le guide Fodor's</span></div>
+      <div><b>Crabes farcis</b><span>cité par le guide Fodor's</span></div>
+      <div><b>Curry d'agneau</b><span>cité par le guide Fodor's</span></div>
+      <div><b>Alloco</b><span>adoré dans les avis clients</span></div>
+    </div>
+    <p class="note">Plats cités par un guide de voyage et par des clients. La carte complète et les prix sont à demander au restaurant.</p>
+  </div>
+</section>
+
+<section class="tonight" id="ce-soir">
+  <div class="wrap tgrid">
+    <div>
+      <div class="kick">Ce soir</div>
+      <p class="status" id="status">—</p>
+      <p class="cd" id="cd"></p>
+      <div class="acts"><a class="btn y" href="tel:+221338275371">Appeler le 33 827 53 71</a><a class="btn g" href="https://www.google.com/maps/search/?api=1&query=Restaurant+New+Africa+Sacr%C3%A9-C%C5%93ur+Dakar" target="_blank" rel="noopener">Itinéraire</a></div>
+      <p class="sub" style="margin-top:24px;font-size:15px">Sacré-Cœur 3, Dakar. Le restaurant n'ouvre que le soir.</p>
+    </div>
+    <div class="hours" id="hours"></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>New Africa · Sacré-Cœur 3, Dakar · 33 827 53 71</span><span>Démo par Nandi Stephen</span></div></footer>
+<div class="mbar" id="mbar"><a class="btn g" href="#ce-soir">Horaires</a><a class="btn y" href="tel:+221338275371">Appeler</a></div>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),seg=(p,a,b)=>cl((p-a)/(b-a),0,1),ease=t=>1-Math.pow(1-t,3);
+const prog=el=>{const r=el.getBoundingClientRect();return cl(-r.top/Math.max(1,el.offsetHeight-innerHeight),0,1);};
+
+
+/* 0 · la mosaïque : la photo de la salle s'assemble, tesselle par tesselle */
+const mosa=$('#mosaique'),mst=$('#mstick'),tw=$('#tiles'),mtitle=$('#mtitle'),mhint=$('#mhint'),mintro=$('#mintro');
+const IMG={src:'img/salle.webp',w:2200,h:1238};let T=[];
+function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);}
+function build(){
+  const W=mst.clientWidth,H=mst.clientHeight,mob=W<700,C=mob?7:14,R=mob?11:8,tw_=W/C,th=H/R;
+  const s=Math.max(W/IMG.w,H/IMG.h),bw=IMG.w*s,bh=IMG.h*s,ox=(W-bw)*.5,oy=(H-bh)*.5;
+  tw.innerHTML='';T=[];
+  for(let r=0;r<R;r++)for(let c=0;c<C;c++){const i=r*C+c,d=document.createElement('div');d.className='tile';
+    d.style.cssText=`left:${c*tw_}px;top:${r*th}px;width:${tw_+.5}px;height:${th+.5}px;background-image:url(${IMG.src});background-size:${bw}px ${bh}px;background-position:${ox-c*tw_}px ${oy-r*th}px`;
+    tw.appendChild(d);
+    const cx=(c+.5)/C-.5,cy=(r+.5)/R-.5;
+    T.push({d,delay:rnd(i)*.45+Math.hypot(cx,cy)*.35,x:(cx*1.6+(rnd(i+7)-.5))*W,y:(cy*1.6+(rnd(i+3)-.5))*H,z:-150-rnd(i+11)*550,rx:(rnd(i+5)-.5)*160,ry:(rnd(i+9)-.5)*160,rz:(rnd(i+13)-.5)*90});}
+  last=-1;
+}
+let last=-1;
+function mFrame(){
+  const p=RM?1:prog(mosa);if(Math.abs(p-last)<.0004)return;last=p;
+  const a=seg(p,0,.62),gap=(1-seg(p,.5,.72))*6+1;
+  T.forEach(t=>{const k=ease(cl((a-t.delay*.55)/(1-.45*.55),0,1)),q=1-k;
+    t.d.style.transform=q<.001?'none':`translate3d(${(t.x*q).toFixed(1)}px,${(t.y*q).toFixed(1)}px,${(t.z*q).toFixed(1)}px) rotateX(${(t.rx*q).toFixed(1)}deg) rotateY(${(t.ry*q).toFixed(1)}deg) rotateZ(${(t.rz*q).toFixed(1)}deg) scale(${(1-q*.3).toFixed(3)})`;
+    t.d.style.opacity=(.55+.45*Math.min(1,k*1.6)).toFixed(3);
+    t.d.style.clipPath=`inset(${(gap/2).toFixed(2)}px)`;});
+  const ti=seg(p,.7,.86);mtitle.style.opacity=ti;mtitle.style.transform=`translateY(${((1-ti)*24).toFixed(1)}px)`;mtitle.style.pointerEvents=ti>.5?'auto':'none';
+  mst.style.setProperty('--shade',ti.toFixed(3));mhint.style.opacity=1-seg(p,0,.05);const io=1-seg(p,.12,.3);mintro.style.opacity=io;mintro.style.transform=`scale(${(1+(1-io)*.15).toFixed(3)})`;
+}
+build();addEventListener('resize',()=>{build();mFrame();});
+let v0=true;new IntersectionObserver(([e])=>v0=e.isIntersecting).observe(mosa);
+addEventListener('scroll',()=>{if(v0)requestAnimationFrame(mFrame);},{passive:true});mFrame();
+
+/* 1 · le compte de la salsa : un, deux, trois (pause), cinq, six, sept (pause) */
+const SAY={1:['Un.','On pousse la porte bleue.'],2:['Deux.','On passe au bar, rue de la Soif.'],3:['Trois.','On sort dans le jardin.'],4:['Et…','On respire.'],5:['Cinq.','Un cocktail pour commencer.'],6:['Six.','On passe à table.'],7:['Sept.','On reste pour la musique.'],8:['Et…','On danse.']};
+const count=$('#compte'),shots=[...document.querySelectorAll('.shot')],dots=[...document.querySelectorAll('.dots i')],num=$('#num'),say=$('#say'),sayB=$('#sayB'),sayS=$('#sayS'),finale=$('#finale'),hint=$('#hint');
+let beat=0;
+function setBeat(b){if(b===beat)return;beat=b;
+  dots.forEach((d,i)=>d.classList.toggle('on',i===b-1));
+  num.textContent=(b===4||b===8)?'·':String(b);
+  sayB.textContent=SAY[b][0];sayS.textContent=SAY[b][1];
+  const showB=b===4?3:b===8?7:b;
+  shots.forEach(s=>{const on=+s.dataset.b===showB;s.style.opacity=on?1:0;});
+  if(!RM){const s=shots.find(s=>+s.dataset.b===showB);if(s){const im=s.firstElementChild,dir=b%2?1:-1;
+    im.animate([{transform:`scale(1.14) rotate(${dir*1.6}deg)`},{transform:'scale(1.04) rotate(0deg)'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)',fill:'forwards'});}
+    num.animate([{transform:'translateY(-50%) scale(1.25)',opacity:.4},{transform:'translateY(-50%) scale(1)',opacity:1}],{duration:380,easing:'cubic-bezier(.2,.8,.2,1)'});
+    say.animate([{transform:'translateY(14px)',opacity:0},{transform:'none',opacity:1}],{duration:360,easing:'cubic-bezier(.2,.8,.2,1)'});}
+}
+function cFrame(){
+  const p=RM?1:prog(count);
+  const b=Math.min(8,1+Math.floor(seg(p,0,.82)*8));setBeat(b);
+  const f=seg(p,.84,.94);finale.style.opacity=f;finale.style.pointerEvents=f>.5?'auto':'none';
+  const fi=finale.querySelector('img');fi.style.transform=`scale(${(1.2-.2*ease(f)).toFixed(4)})`;
+  num.style.opacity=1-f;say.style.opacity=1-f;$('.dots').style.opacity=1-f;
+  hint.style.opacity=1-seg(p,0,.04)-f;
+}
+setBeat(1);
+let v1=true;new IntersectionObserver(([e])=>v1=e.isIntersecting).observe(count);
+addEventListener('scroll',()=>{if(v1)requestAnimationFrame(cFrame);},{passive:true});cFrame();
+
+/* 4 · ce soir : ouvert, fermé, compte à rebours (heure de Dakar) */
+const H=[['Lundi',1110,1440],['Mardi',1110,1440],['Mercredi',1110,1440],['Jeudi',1110,1440],['Vendredi',1110,1560],['Samedi',1110,1560],['Dimanche',null,null]];
+const fmt=m=>{m=((m%1440)+1440)%1440;return Math.floor(m/60)+'h'+(m%60?String(m%60).padStart(2,'0'):'');};
+$('#hours').innerHTML=H.map((h,i)=>`<div class="${h[1]===null?'off':''}" data-i="${i}"><span>${h[0]}</span><span>${h[1]===null?'Fermé':fmt(h[1])+' – '+fmt(h[2])}</span></div>`).join('');
+function tick(){
+  const n=new Date(),d=new Date(n.getTime()+n.getTimezoneOffset()*6e4);const wd=(d.getDay()+6)%7,mins=d.getHours()*60+d.getMinutes();
+  document.querySelectorAll('#hours div').forEach(el=>el.classList.toggle('today',+el.dataset.i===wd));
+  const prev=H[(wd+6)%7];let open=false,closeAt=0;
+  if(prev[2]&&prev[2]>1440&&mins<prev[2]-1440){open=true;closeAt=prev[2]-1440;}
+  const t=H[wd];if(t[1]!==null&&mins>=t[1]&&mins<t[2]){open=true;closeAt=t[2];}
+  const st=$('#status'),cd=$('#cd');
+  if(open){st.innerHTML='C\u2019est <em>ouvert</em>.';const left=closeAt-mins;cd.innerHTML=`Encore <b>${Math.floor(left/60)}h${String(left%60).padStart(2,'0')}</b> avant la fermeture, à ${fmt(closeAt)}.`;$('#openline').textContent='Ouvert en ce moment';}
+  else{let k=0,w=wd,start=null;for(;k<8;k++){const day=H[(wd+k)%7];if(day[1]!==null&&(k>0||mins<day[1])){start=k*1440+day[1]-mins;w=(wd+k)%7;break;}}
+    st.innerHTML=wd===6?'Fermé le <em>dimanche</em>.':'On ouvre <em>à '+fmt(H[w][1])+'</em>.';
+    const hh=Math.floor(start/60),mm=start%60;cd.innerHTML=`Ouverture dans <b>${hh}h${String(mm).padStart(2,'0')}</b>${k===0?', ce soir':k===1?', demain soir':', '+H[w][0].toLowerCase()+' soir'}.`;$('#openline').textContent='Le soir, dès 18h30';}
+}
+tick();setInterval(tick,30000);
+
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');rv.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>rv.observe(e));
+const mbar=$('#mbar');new IntersectionObserver(([e])=>mbar.classList.toggle('on',!e.isIntersecting)).observe(mosa);
+})();
+</script>
+</body>
+</html>
